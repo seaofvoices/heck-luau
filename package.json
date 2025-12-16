@@ -1,0 +1,43 @@
+{
+  "name": "@seaofvoices/heck-luau",
+  "version": "0.5.0",
+  "description": "A case conversion library for Luau",
+  "license": "MIT",
+  "author": "jeparlefrancais <jeparlefrancais21@gmail.com>",
+  "homepage": "https://github.com/seaofvoices/heck-luau#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seaofvoices/heck-luau.git"
+  },
+  "main": "src/init.luau",
+  "keywords": [
+    "luau",
+    "roblox",
+    "string",
+    "case",
+    "camel",
+    "snake",
+    "unicode"
+  ],
+  "scripts": {
+    "build": "sh ./scripts/build.sh",
+    "clean": "rm -rf node_modules build temp",
+    "format": "stylua .",
+    "lint": "sh ./scripts/analyze.sh && selene src",
+    "lint:luau": "sh ./scripts/analyze.sh",
+    "lint:selene": "selene src",
+    "prepare": "npmluau",
+    "style-check": "stylua . --check",
+    "test:roblox": "sh ./scripts/roblox-test.sh",
+    "verify-pack": "yarn pack --dry-run"
+  },
+  "dependencies": {
+    "luau-character": "^0.2.0"
+  },
+  "devDependencies": {
+    "@jsdotlua/jest": "^3.10.0",
+    "@jsdotlua/jest-globals": "^3.10.0",
+    "npmluau": "^0.1.2"
+  },
+  "packageManager": "yarn@4.12.0"
+}
